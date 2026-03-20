@@ -1,4 +1,3 @@
-import HTML from "./assets/course-1.jpg";
 import React, { useState } from "react";
 import propTypes from "prop-types";
 
